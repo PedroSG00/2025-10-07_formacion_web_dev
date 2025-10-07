@@ -1,10 +1,3 @@
----
-# Teoría y Documentación de HTML Semántico (basado en index.html)
-
-Este documento explica de forma teórica y didáctica las etiquetas HTML empleadas en el proyecto, su función, y las buenas prácticas de semántica web.
-
----
-
 # 💻 Formación Web Dev – HTML
 **Fecha:** 07/10/2025  
 
