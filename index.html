@@ -1,125 +1,197 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+<!-- 
+    =====================================================
+    PORTFOLIO PROFESIONAL DE PEDRO - EJEMPLO EDUCATIVO
+    =====================================================
+
+    Este documento HTML muestra la estructura básica y semántica
+    de un sitio web tipo "Portfolio personal".
+
+    Se incluyen ejemplos de:
+    - Etiquetas de bloque y en línea
+    - Elementos semánticos modernos (header, main, section, article, footer)
+    - Navegación interna y externa
+    - Comentarios educativos sobre la semántica
+    - Uso de <div> y <span>
+-->
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio de Pedro</title>
+    <title>Portfolio de Pedro | Desarrollador Frontend</title>
+
+    <!-- Favicon del sitio -->
     <link rel="icon" type="image/webp" href="./img/Npc_sherma.webp">
 </head>
 
 <body>
+    <!-- =====================================================
+         ENCABEZADO PRINCIPAL DEL SITIO
+         ===================================================== -->
     <header>
         <h1>Portfolio de Pedro</h1>
-        <img id="caraPedro" width="100" height="100" title="Una imagen de Pedro" src="./img/pedro.jfif"
-            alt="Una imagen de Pedro.">
-        <p>Hola mi nombre es Pedro, soy <strong>Desarrollador Web</strong> y <em>Socialista</em></p>
 
+        <!-- Imagen representativa del autor -->
+        <img id="caraPedro" width="120" height="120" title="Retrato de Pedro" src="./img/pedro.jfif"
+            alt="Retrato de Pedro, desarrollador frontend.">
+
+        <!-- Presentación personal -->
+        <p>
+            ¡Hola! Soy Pedro, <strong>Desarrollador Web Frontend</strong> con pasión por crear interfaces eficientes y
+            accesibles.
+            Me especializo en <em>React</em>, <em>TypeScript</em> y <em>Node.js</em>.
+        </p>
+
+        <!-- 
+            <strong> resalta un texto con importancia semántica (significa "importante").
+            <em> enfatiza un texto (significa "enfatizado" o "con énfasis").
+        -->
+
+        <!-- Menú de navegación principal -->
         <nav>
             <ul>
-                <li>
-                    <a href="#competencias">Checkea mis competencias profesionales</a>
-                </li>
-                <li>
-                    <a href="#caraPedro">Aqui mi cara</a>
-                </li>
-                <li>
-                    <a target="_blank" href="https://youtube.com">Youtube</a>
-                </li>
+                <li><a href="#experiencia">Experiencia profesional</a></li>
+                <li><a href="#proyectos">Proyectos destacados</a></li>
+                <li><a target="_blank" href="https://www.linkedin.com/">LinkedIn</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+         ===================================================== -->
     <main>
-        <section>
+        <!-- ================== SECCIÓN: EXPERIENCIA ================== -->
+        <section id="experiencia">
             <header>
-                <h2>Experiencia laboral</h2>
+                <h2>Experiencia profesional</h2>
             </header>
 
+            <!-- Cada experiencia va dentro de un <article> -->
             <article>
-                <h3>Peon de carpinteria</h3>
-                <p>3 Años en Puertas Gallmax, una carpinteria familiar etc etc etc</p>
+                <h3>OCM Software Solutions</h3>
+                <p><strong>Puesto:</strong> Desarrollador Frontend (2021 - Presente)</p>
+                <p>Desarrollo y mantenimiento de aplicaciones web empresariales con React, TypeScript y Node.js.
+                    Participación en el diseño de interfaces y optimización de rendimiento.</p>
             </article>
 
             <article>
-                <h3>Core, departamento de soporte en Selectra</h3>
-                <p>Mes y medio en una empresa de comparación de precios de seguros de luz y gas</p>
+                <h3>Selectra</h3>
+                <p><strong>Puesto:</strong> Agente de soporte técnico (2020)</p>
+                <p>Gestión de incidencias y soporte en la plataforma de comparación de tarifas de energía y
+                    telecomunicaciones.</p>
             </article>
 
             <article>
-                <h3>Desarrollador Frontend</h3>
-                <p>3 años como desarrollador Web en OCM Software Solutions</p>
+                <h3>Carpintería Gallmax</h3>
+                <p><strong>Puesto:</strong> Peón de carpintería (2016 - 2019)</p>
+                <p>Trabajo manual en fabricación y montaje de puertas y mobiliario.
+                    Adquisición de experiencia en trabajo en equipo y atención al detalle.</p>
             </article>
         </section>
 
         <hr>
 
-        <section>
+        <!-- ================== SECCIÓN: PROYECTOS ================== -->
+        <section id="proyectos">
             <header>
-                <h2>Proyectos</h2>
+                <h2>Proyectos destacados</h2>
             </header>
+
+            <!-- 
+                =====================================================
+                USO DE <div> – CONTENEDOR GENÉRICO DE BLOQUE
+                =====================================================
+                - <div> es un contenedor de "bloque".
+                - Se usa para agrupar elementos cuando no hay una etiqueta semántica mejor.
+                - Permite aplicar estilos (CSS) o scripts (JS) a un conjunto de elementos.
+                - No tiene significado semántico propio, solo estructural o visual.
+            -->
+
+            <!-- Proyecto 1 -->
             <article>
                 <h3>
-                    <a href="https://www.youtube.com/?app=desktop&hl=es">
-                        Version propia de blablacar
+                    <a href="https://github.com/pedrodev/blablacar-clone" target="_blank">
+                        RideConnect – Plataforma de viajes compartidos
                     </a>
                 </h3>
-                <div>
-                    <p class="proyects-paragraph">
-                        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                        <span class="important-text">
-                            Id quaerat inventore a dicta
-                            dolore
-                            quasi
-                        </span>
-                        maxime, necessitatibus eligendi! Ab eius aut voluptate culpa inventore nesciunt nihil deserunt
-                        neque
-                        ratione ipsa?
-                    </p>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa
-                        consequatur ipsa dolorum, hic
-                        minus ut itaque repellat omnis sapiente officia velit, excepturi alias quos saepe, magni in
-                        voluptate ducimus quam?</p>
-                </div>
-                <div>
-                    <ul>
-                        <li>React</li>
-                        <li>NodeJS</li>
-                        <li>MongoDB</li>
-                        <li>Express</li>
-                        <li>Booststrap</li>
-                    </ul>
-                </div>
 
-            </article>
-
-            <article>
-                <h3>Buscador de recambios</h3>
-                <div>
-                    <p>Sistema de busquedas de repuestos de motor</p>
+                <div class="descripcion-proyecto">
                     <p>
-                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Labore animi earum totam enim eligendi
-                        provident, nihil tempore vero itaque voluptatibus molestiae! Mollitia soluta nemo quos sunt non
-                        laborum ab eos.
+                        Aplicación web inspirada en Blablacar para conectar conductores y pasajeros.
+                        Desarrollada con <strong>MERN Stack</strong> (MongoDB, Express, React, NodeJS).
+                    </p>
+                    <p>
+                        Incluye autenticación JWT, gestión de rutas dinámicas y panel de administración responsive.
                     </p>
                 </div>
+
+                <ul>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>MongoDB</li>
+                    <li>Express</li>
+                    <li>Bootstrap</li>
+                </ul>
             </article>
 
+            <!-- Proyecto 2 -->
             <article>
-                <h3>TripKike</h3>
-                <p>La comida rica de la zona</p>
+                <h3>
+                    <a href="https://github.com/pedrodev/engine-finder" target="_blank">
+                        EngineFinder – Buscador de recambios de motor
+                    </a>
+                </h3>
+                <p>
+                    Aplicación de búsqueda de recambios por referencia o modelo de vehículo.
+                    Implementación de filtrado avanzado y sistema de favoritos.
+                </p>
             </article>
 
-        </section>
+            <!-- Proyecto 3 -->
+            <article>
+                <h3>
+                    <a href="https://github.com/pedrodev/tripkike" target="_blank">
+                        TripKike – Guía gastronómica local
+                    </a>
+                </h3>
 
+                <div class="bloque-proyecto">
+                    <p>
+                        Proyecto colaborativo que recopila los mejores lugares para comer en distintas regiones.
+                        Enfocado en usabilidad móvil y reseñas geolocalizadas.
+                    </p>
+
+                    <!-- 
+                        =====================================================
+                        USO DE <span> – CONTENEDOR GENÉRICO EN LÍNEA
+                        =====================================================
+                        - <span> se usa dentro de párrafos u otros elementos en línea.
+                        - Sirve para aplicar estilo o comportamiento a una parte concreta del texto.
+                        - No tiene valor semántico, solo de agrupación en línea.
+                        - Ejemplo: resaltar o cambiar color de una palabra.
+                        - No aplicar estilos hasta clase de CSS porfi!
+                    -->
+                    <p>
+                        Ejemplo de uso de <span style="color: teal; font-weight: bold;">&lt;span&gt;</span> para
+                        resaltar
+                        un fragmento de texto sin alterar la estructura del párrafo.
+                    </p>
+
+                    <img src="./img/Npc_sherma.webp" width="200" alt="Captura del proyecto TripKike.">
+                </div>
+            </article>
+        </section>
     </main>
 
+    <!-- =====================================================
+         PIE DE PÁGINA
+         ===================================================== -->
     <footer>
-        <p>
-            Copyright SuPutaMadre Records
-        </p>
+        <p>&copy; 2025 Pedro Dev – Todos los derechos reservados</p>
+        <p>Contacto: <a href="mailto:pedro.dev@email.com">pedro.dev@email.com</a></p>
     </footer>
-
 </body>
 
 </html>
