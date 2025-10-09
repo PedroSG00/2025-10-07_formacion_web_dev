@@ -23,6 +23,20 @@
 
     <!-- Favicon del sitio -->
     <link rel="icon" type="image/webp" href="./img/Npc_sherma.webp">
+
+    <!-- <style>
+        /* Ejemplo de estilado de un id  */
+        #porfolio-heading {
+            color: red;
+        }
+
+        /* Ejemplo de estilado de un elemento por clases */
+        .subtitle {
+            color: red;
+        }
+    </style> -->
+
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
 <body>
@@ -30,32 +44,40 @@
          ENCABEZADO PRINCIPAL DEL SITIO
          ===================================================== -->
     <header>
-        <h1>Portfolio de Pedro</h1>
+        <!--Ejemplo de estilos en linea -->
+        <!-- <h1 style="color: red">Portfolio de Pedro</h1> -->
 
-        <!-- Imagen representativa del autor -->
-        <img id="caraPedro" width="120" height="120" title="Retrato de Pedro" src="./img/pedro.jfif"
-            alt="Retrato de Pedro, desarrollador frontend.">
-
-        <!-- Presentación personal -->
-        <p>
-            ¡Hola! Soy Pedro, <strong>Desarrollador Web Frontend</strong> con pasión por crear interfaces eficientes y
-            accesibles.
-            Me especializo en <em>React</em>, <em>TypeScript</em> y <em>Node.js</em>.
-        </p>
-
-        <!-- 
-            <strong> resalta un texto con importancia semántica (significa "importante").
-            <em> enfatiza un texto (significa "enfatizado" o "con énfasis").
-        -->
-
-        <!-- Menú de navegación principal -->
         <nav>
-            <ul>
+            <ul class="navigation">
                 <li><a href=https://youtube.com />Experiencia profesional</a></li>
                 <li><a href=https://youtube.com />Proyectos destacados</a></li>
                 <li><a target="_blank" href="https://youtube.com/">LinkedIn</a></li>
             </ul>
         </nav>
+
+        <div class="presentation">
+            <img id="profile-image" width="120" height="120" title="Retrato de Pedro" src="./img/pedro.jfif"
+                alt="Retrato de Pedro, desarrollador frontend.">
+            <div>
+                <h1 id="porfolio-heading">Pedro José Suárez Gallardo</h1>
+                <p>
+                    ¡Hola! Soy Pedro, <strong>Desarrollador Web Frontend</strong> con pasión por crear interfaces
+                    eficientes y
+                    accesibles.
+                    Me especializo en <em>React</em>, <em>TypeScript</em> y <em>Node.js</em>.
+                </p>
+                <!-- Imagen representativa del autor -->
+            </div>
+
+            <!-- Presentación personal -->
+
+
+            <!-- 
+            <strong> resalta un texto con importancia semántica (significa "importante").
+            <em> enfatiza un texto (significa "enfatizado" o "con énfasis").
+        -->
+
+            <!-- Menú de navegación principal -->
     </header>
 
     <!-- =====================================================
@@ -65,11 +87,11 @@
         <!-- ================== SECCIÓN: EXPERIENCIA ================== -->
         <section id="experiencia">
             <header>
-                <h2>Experiencia profesional</h2>
+                <h2 class="subtitle second-class center">Experiencia profesional</h2>
             </header>
 
             <!-- Cada experiencia va dentro de un <article> -->
-            <article>
+            <article class="center">
                 <h3>OCM Software Solutions</h3>
                 <p><strong>Puesto:</strong> Desarrollador Frontend (2021 - Presente)</p>
                 <p>Desarrollo y mantenimiento de aplicaciones web empresariales con React, TypeScript y Node.js.
@@ -96,7 +118,7 @@
         <!-- ================== SECCIÓN: PROYECTOS ================== -->
         <section id="proyectos">
             <header>
-                <h2>Proyectos destacados</h2>
+                <h2 class="center">Proyectos destacados</h2>
             </header>
 
             <!-- 
